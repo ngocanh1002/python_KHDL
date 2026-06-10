@@ -1,6 +1,6 @@
 # Remaining Useful Life Estimation via Transformer Encoder Enhanced by a Gated Convolutional Unit
 
-> Đồ án môn **Python cho Khoa học dữ liệu** — Lớp 23TTH, Khoa Toán – Tin học
+> **Python cho Khoa học dữ liệu** - Khoa Toán - Tin học
 > Giảng viên: ThS. Hà Văn Thảo
 
 Dự đoán **Thời gian hữu ích còn lại (Remaining Useful Life – RUL)** của động cơ turbofan bằng mô hình lai **GCU-Transformer**, kết hợp Transformer Encoder với Gated Convolutional Unit, trên bộ dữ liệu **NASA C-MAPSS**.
